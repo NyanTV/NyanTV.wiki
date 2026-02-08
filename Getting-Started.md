@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will help you set up NyanTV on your Android TV device for the first time.
 
 ### Prerequisites
