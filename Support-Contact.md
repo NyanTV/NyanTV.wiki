@@ -1,7 +1,7 @@
 Having issues, found a bug, or have a question?
 
-### Official Support Channel
-The primary and fastest way to get help is through our official Telegram group:
+### Official Support Channels
+The primary and fastest way to get help is through our official Telegram group & Stoat server:
 
 *   **Telegram Support Group:** [t.me/NyanSupport](https://t.me/NyanSupport)
 *   **Stoat Support Server:** [stoat.chat/invite/fKzse8yy](https://stoat.chat/invite/fKzse8yy)
