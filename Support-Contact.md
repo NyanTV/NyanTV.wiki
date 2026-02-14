@@ -3,7 +3,8 @@ Having issues, found a bug, or have a question?
 ### Official Support Channel
 The primary and fastest way to get help is through our official Telegram group:
 
-*   **Telegram Support Group:** [https://t.me/NyanSupport](https://t.me/NyanSupport)
+*   **Telegram Support Group:** [t.me/NyanSupport](https://t.me/NyanSupport)
+*   **Stoat Support Server:** [stoat.chat/invite/fKzse8yy](https://stoat.chat/invite/fKzse8yy)
 
 Please describe your issue clearly when seeking help. You are also welcome to discuss the app with other users there.
 
