@@ -4,6 +4,23 @@ This guide will help you set up NyanTV on your Android TV device for the first t
 *   An **Android TV**, **Google TV**, or **Fire TV** device.
 *   An active [AniList](https://anilist.co/) account.
 
+### Installation
+
+Choose the easiest method for your device:
+
+#### Method 1: LocalSend (Recommended)
+1. Install **LocalSend** from the Play Store on both your TV and phone
+2. Download the latest NyanTV APK on your phone:  
+   [https://github.com/NyanTV/NyanTV/releases/latest](https://github.com/NyanTV/NyanTV/releases/latest)
+3. Open LocalSend on both devices (make sure they're on the same Wi-Fi)
+4. On your phone, select the APK file and send it to your TV
+
+#### Method 2: Downloader App
+1. Install **Downloader** from the Play Store
+2. Open Downloader and enter this URL: `https://github.com/NyanTV/NyanTV/releases/latest`
+3. Download the latest APK and click **Install** when prompted
+
+
 ### First-Time Login (Recommended Method)
 
 Logging in with a TV remote and on-screen keyboard can be difficult. We highly recommend the following method for a smooth first-time setup:
