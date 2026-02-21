@@ -9,7 +9,7 @@ This guide will help you set up NyanTV on your Android TV device for the first t
 Choose the easiest method for your device:
 
 #### Method 1: LocalSend (Recommended)
-1. Install **LocalSend** from the Play Store on both your TV and phone
+1. Install [LocalSend](https://localsend.org/) from the Play Store or App Store on both your TV and phone
 2. Download the latest NyanTV APK on your phone:  
    [https://github.com/NyanTV/NyanTV/releases/latest](https://github.com/NyanTV/NyanTV/releases/latest)
 3. Open LocalSend on both devices (make sure they're on the same Wi-Fi)
