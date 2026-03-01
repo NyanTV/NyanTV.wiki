@@ -2,7 +2,7 @@ This guide will help you set up NyanTV on your Android TV device for the first t
 
 ### Prerequisites
 *   An **Android TV**, **Google TV**, or **Fire TV** device.
-*   An active [AniList](https://anilist.co/) account.
+*   An active [AniList](https://anilist.co/) / [MAL](https://myanimelist.net/) account.
 
 ### Installation
 
@@ -41,7 +41,7 @@ Logging in with a TV remote and on-screen keyboard can be difficult. We highly r
 2.  **Complete the Login Flow in NyanTV:**
     *   Open the **NyanTV** app.
     *   When prompted to log in, the app will open a web page in your default browser (ideally TV Bro).
-    *   **Log in to your AniList account** on this page.
+    *   **Log in to your AniList / MAL account** on this page.
 
 3.  **Handle the Authorization Redirect:**
     *   After logging in, nothing might happen at first. **Wait a few seconds.**
