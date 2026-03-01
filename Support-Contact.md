@@ -4,6 +4,7 @@ Having issues, found a bug, or have a question?
 The primary and fastest way to get help is through our official Telegram group & Stoat server:
 
 *   **Telegram Support Group:** [t.me/NyanSupport](https://t.me/NyanSupport)
+*   **Discord Support Server:** [discord.gg/y2vaFPXs4F](https://discord.gg/y2vaFPXs4F)
 *   **Stoat Support Server:** [stoat.chat/invite/fKzse8yy](https://stoat.chat/invite/fKzse8yy)
 
 Please describe your issue clearly when seeking help. You are also welcome to discuss the app with other users there.
