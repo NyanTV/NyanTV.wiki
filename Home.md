@@ -15,7 +15,6 @@ NyanTV is a tracking tool only. It does not host, provide, distribute, or endors
 Use the sidebar or the links below to navigate to detailed guides.
 
 *   [[Getting Started | Getting-Started]]
-*   [[Recommended Settings | Recommended-Settings]]
 *   [[Support & Contact | Support-Contact]]
 
 Feel free to check out the [[Screenshots | Screenshots]] before installation.
