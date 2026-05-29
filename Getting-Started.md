@@ -49,4 +49,4 @@ Logging in with a TV remote and on-screen keyboard can be difficult. We highly r
     *   **If the app does NOT open automatically:** Simply **close the browser window** using the `X` button (usually in the top-left corner).
     *   You will be automatically returned to the NyanTV app, where you should now be logged in.
 
-You are now ready to use NyanTV! For the best visual experience, please check the [[Recommended Settings]] page.
+You are now ready to use NyanTV!
