@@ -6,10 +6,8 @@ Here's a visual tour of NyanTV's interface. Media Player screenshots are not inc
 *Quickly access popular content and recently watched stuff*
 
 ## Android TV Launcher View
-<img width="100%" alt="projectivity launcher" src="https://github.com/user-attachments/assets/1b5e307d-c4dc-4d2e-a5aa-98ace1f519be" />
+<img width="100%" alt="projectivity launcher" src="https://github.com/user-attachments/assets/c84d7c0f-8f21-419d-90ad-4e4196acf629" />
 
-> [!NOTE]
-> This screenshot is from the Flutter version, it does not exist in the Jetpack Compose version yet.
 
 *Launcher interface optimized for big screens, with continue last watched feature (I use [Projectivy Launcher](https://play.google.com/store/apps/details?id=com.spocky.projengmenu))*
 
